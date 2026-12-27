@@ -1,0 +1,7 @@
+REI Verified Agent
+An independent reference experiment from Research & Engineering Intelligence (REI).
+Copyright 2026 0xFailSafe contributors.
+
+This distribution does not bundle the Lean toolchain. Lean 4 is available
+separately under the Apache License, Version 2.0; see
+https://github.com/leanprover/lean4/blob/v4.37.1/LICENSE
